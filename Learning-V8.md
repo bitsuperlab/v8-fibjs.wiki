@@ -1,0 +1,3 @@
+1 A tour of V8: object representation
+http://jayconrod.com/posts/52/a-tour-of-v8-object-representation
+http://newhtml.net/v8-object-representation/
