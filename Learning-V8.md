@@ -18,3 +18,6 @@ https://github.com/v8/v8-git-mirror/commit/166b6d07479da6983746f10a1cd3a1ffb1e21
 
 7 Get Started
 https://developers.google.com/v8/get_started
+
+8 V8 Class Reference
+http://izs.me/v8-docs/classv8_1_1Isolate.html
