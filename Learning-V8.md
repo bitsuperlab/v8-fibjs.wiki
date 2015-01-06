@@ -13,6 +13,8 @@ http://blog.csdn.net/headool/article/details/15026909
 5 Samples
 http://v8.googlecode.com/svn/trunk/samples/shell.cc
 
+http://abyssly.com/2013/08/20/v8_js_shell/
+
 6 The commit that remove old deprecated style callbacks
 https://github.com/v8/v8-git-mirror/commit/166b6d07479da6983746f10a1cd3a1ffb1e21fa1#diff-3dd7a0f46b1e5c1cc67921449e7180acL2129
 
