@@ -15,3 +15,6 @@ http://v8.googlecode.com/svn/trunk/samples/shell.cc
 
 6 The commit that remove old deprecated style callbacks
 https://github.com/v8/v8-git-mirror/commit/166b6d07479da6983746f10a1cd3a1ffb1e21fa1#diff-3dd7a0f46b1e5c1cc67921449e7180acL2129
+
+7 Get Started
+https://developers.google.com/v8/get_started
