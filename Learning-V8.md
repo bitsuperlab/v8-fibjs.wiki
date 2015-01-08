@@ -23,3 +23,6 @@ https://developers.google.com/v8/get_started
 
 8 V8 Class Reference
 http://izs.me/v8-docs/classv8_1_1Isolate.html
+
+9.
+http://stackoverflow.com/questions/23825034/in-v8-why-does-isolategetcurrent-return-null
